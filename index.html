@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Inicio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<nav class="menu">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="normas.html">Normas APA</a></li>
+        <li><a href="quien.html">¿Quien somos?</a></li>
+        <li><a href="test.html">Test</a></li>
+    </ul>
+</nav>
+
+<script>
+    let a = String(prompt("ingrese su nombre de usuario"));
+     document.write('<p id="mgs">Hola bienvenido a mi pagina web ' + a + ' </p>');
+</script>
+
+<p class="primer">En esta pagina veras que son las normas apa <br> y su uso practico en documentos ademas, <br> de que contamos con recursos para hacerla interactiva y llevadera <br>(prueba a hacerle click al personaje en la esquina inferior izquierda)</p>
+<img class="ft2" src="ft.jpg"><br>
+
+<p class="second">Para empezar hablemos sobre word un poco,<br> Microsoft Word es un procesador de texto<br> que permite crear, editar y dar formato a<br> documentos escritos de manera digital. Se utiliza para elaborar cartas,<br> informes, trabajos escolares y otros textos, ofreciendo herramientas para<br> cambiar el tipo de letra, organizar párrafos, insertar imágenes<br> y guardar o imprimir documentos de forma sencilla.</p>
+<img class="ft3" src="w.jpg">
+
+<img id="character" src="angler.jpg">
+<div id="messageBox"></div>
+
+<script>
+const character = document.getElementById("character");
+const messageBox = document.getElementById("messageBox");
+
+const mensajes = [
+    "¿Sabias que? Las normas APA se originaron en 1929.",
+    "¿Sabías que? las normas APA Fueron desarrolladas por la American Psychological Association?",
+    "¿Sabías que? La primera versión de las normas tenía solo 7 páginas.",
+    "¿Sabías que? Al inicio estaban pensadas únicamente para revistas científicas, no para estudiantes.",
+    "¿Sabías que? La edición más usada actualmente en muchos países es la séptima.",
+    "¿Sabías que? Es uno de los estilos más utilizados en el mundo junto con MLA y Chicago.",
+    "¿Sabías que? El manual APA es uno de los libros más vendidos en el área académica a nivel mundial.",
+    "¿Sabías que? En sus inicios, las normas se imprimían en pequeños folletos que se repartían entre investigadores.",
+    "¿Sabías que? Existe una versión oficial en español publicada por la propia APA.",
+    "¿Sabias que? Antes solo se permitía citar hasta 6 autores; ahora se pueden incluir hasta 20 en una referencia.",
+];
+
+character.addEventListener("click", () => {
+
+    const randomIndex = Math.floor(Math.random() * mensajes.length);
+    messageBox.textContent = mensajes[randomIndex];
+
+    messageBox.style.display = "block";
+
+    setTimeout(() => {
+        messageBox.style.display = "none";
+    }, 10000);
+});
+</script>
+
+</body>
+</html>

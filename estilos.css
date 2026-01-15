@@ -1,0 +1,179 @@
+body{
+    background-color: rgba(253, 255, 135, 0.788);
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: verdana;
+    color: #000;
+    text-decoration: underline;
+}
+
+.ft2,.ft3,.ft4{
+    padding: 5px;
+    background: rgb(0, 0, 0);
+}
+
+#mgs{
+    text-align: center;
+    font-size: 50px;
+}
+
+.menu {
+    background: linear-gradient(to right, #0400ff, #5f5f5f,#00ffff);
+    padding: 10px 0;
+}
+
+.menu ul {
+    list-style: none;   
+    margin: 0;
+    padding: 0;
+    display: flex;     
+    justify-content: center; 
+}
+
+.menu li {
+    margin: 0 75px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    text-decoration: none;
+}
+
+.primer{
+    padding-top:30px;
+    text-align: right;
+    font-family: Verdana;
+    font-size: 15px;
+    color: rgb(0, 17, 255);
+}
+
+.ft2{
+    width:300px;
+    height:auto;
+    float: right;
+    display: block;
+}
+
+.second{
+    clear: both;
+    padding-top: 30px;
+    text-align: center;
+    font-family: verdana;
+    font-size: 16px;
+    color: #000;
+}
+
+.ft3{
+    width:300px;
+    height:auto;
+    display: block;
+    margin: 20px auto;
+}
+
+.tercer{
+    clear: both;
+    padding-top:30px;
+    text-align: right;
+    font-family: Verdana;
+    font-size: 15px;
+    color: rgb(119, 0, 255);
+}
+
+.ft4{
+    width:400px;
+    height:auto;
+    float: right;
+    display: block;   
+}
+
+.cuart{
+    padding-top: 60px;
+    text-align: center;
+    font-size: 30px;
+    font-family: arial;
+    color: #1fff3d;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.container iframe {
+    width: 795px;
+    height: 690px;
+    border: none;
+}
+
+#character {
+    width: 180px;
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    cursor: pointer;
+    transition: 0.2s;
+    z-index: 20;
+}
+
+#character:hover {
+    transform: scale(1.05);
+}
+
+#messageBox {
+    display: none;
+    max-width: 240px;
+    background: white;
+    color: #000;
+    padding: 18px 22px;
+    border-radius: 25px;
+    position: fixed;
+
+    bottom: 80px;
+    left: 190px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    border: 4px solid black;
+    box-shadow: 4px 4px 0px #000;
+
+    z-index: 30;
+    animation: fadeIn 0.25s ease;
+}
+
+#messageBox::after {
+    content: "";
+    position: absolute;
+
+    bottom: 20px;
+    left: -25px;
+
+    width: 0;
+    height: 0;
+
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-right: 25px solid black;
+}
+#messageBox::before {
+    content: "";
+    position: absolute;
+
+    bottom: 20px;
+    left: -21px;
+
+    width: 0;
+    height: 0;
+
+    border-top: 13px solid transparent;
+    border-bottom: 13px solid transparent;
+    border-right: 21px solid white;
+}

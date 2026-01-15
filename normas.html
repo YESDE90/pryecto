@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>NORMAS APA</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<nav class="menu">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="normas.html">Normas APA</a></li>
+        <li><a href="quien.html">¿Quien somos?</a></li>
+        <li><a href="test.html">Test</a></li>
+    </ul>
+</nav>
+<h1>¿Qué son las normas APA?</h1>
+<p class="primer">Las normas APA son un conjunto de reglas y lineamientos creados<br> por la American Psychological Association para estandarizar<br> la forma en que se presentan trabajos<br> académicos y científicos. Su objetivo principal es que<br> los textos sean claros, ordenados y fáciles de<br> comprender, permitiendo que cualquier lector identifique<br> correctamente las ideas del autor y las<br> fuentes utilizadas.</p>
+<img class="ft2" src="apa.jpg"><br>
+
+<p class="second">Estas normas regulan aspectos como el formato del documento<br> (márgenes, tipo y tamaño de letra, interlineado),<br> la estructura del trabajo (portada, resumen, introducción,<br> desarrollo y referencias) y la manera adecuada<br> de citar dentro del texto. Gracias a esto, se evita<br> el plagio y se da crédito apropiado a los autores<br> originales de las ideas o investigaciones citadas.</p>
+<img class="ft3" src="inv.jpg">
+
+<p class="tercer">Además, las normas APA establecen cómo elaborar la lista<br> de referencias al final del trabajo, indicando<br> el orden y la información necesaria según el tipo de<br> fuente (libros, artículos, páginas web, entre otros).<br> Su uso es muy común en áreas como psicología, educación<br> y ciencias sociales, y resulta fundamental para<br> mantener la ética y el rigor académico en los trabajos escritos.</p>
+<img class="ft4" src="com.jpg">
+
+<img id="character" src="angler.jpg">
+<div id="messageBox"></div>
+
+<script>
+const character = document.getElementById("character");
+const messageBox = document.getElementById("messageBox");
+
+const mensajes = [
+    "¿Sabias que? Las normas APA se originaron en 1929.",
+    "¿Sabías que? las normas APA Fueron desarrolladas por la American Psychological Association?",
+    "¿Sabías que? La primera versión de las normas tenía solo 7 páginas.",
+    "¿Sabías que? Al inicio estaban pensadas únicamente para revistas científicas, no para estudiantes.",
+    "¿Sabías que? La edición más usada actualmente en muchos países es la séptima.",
+    "¿Sabías que? Es uno de los estilos más utilizados en el mundo junto con MLA y Chicago.",
+    "¿Sabías que? El manual APA es uno de los libros más vendidos en el área académica a nivel mundial.",
+    "¿Sabías que? En sus inicios, las normas se imprimían en pequeños folletos que se repartían entre investigadores.",
+    "¿Sabías que? Existe una versión oficial en español publicada por la propia APA.",
+    "¿Sabias que? Antes solo se permitía citar hasta 6 autores; ahora se pueden incluir hasta 20 en una referencia.",
+];
+
+character.addEventListener("click", () => {
+
+    const randomIndex = Math.floor(Math.random() * mensajes.length);
+    messageBox.textContent = mensajes[randomIndex];
+
+    messageBox.style.display = "block";
+
+    setTimeout(() => {
+        messageBox.style.display = "none";
+    }, 10000);
+});
+</script>
+
+</body>
+</html>
